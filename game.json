@@ -1,0 +1,21 @@
+{
+  "repo": "FSTREETiOS",
+  "revision": "2c67c644de58c36e36d46ba9b64ee0be5cdf4415",
+  "title": "FIFA Street",
+  "disc": "1",
+  "media": "78AA9072",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "f4902ab0a2515ca64675544852a0263ba429863dad13dc19b7c2d989c97aa2b1"
+    },
+    {
+      "path": "fifadllzf.xex.dll",
+      "sha256": "9d2fb47c3caf279d55962f671afc5b8eb7a597717d44ccb5995dd002a3c26201"
+    },
+    {
+      "path": "dlc/dlc_footballcompeng/dlc/footballcompeng/footballcompengzf.xex.dll",
+      "sha256": "a5fa0ee8c6f877636f4b5498eadbd23180d28532cb9e2f7a53da872fd890ba81"
+    }
+  ]
+}
